@@ -1,7 +1,6 @@
 # data-integration-project-final
 
 # B142 Data Integration — US Adult Obesity vs State Population
-
 This is my final project for the Data Integration module. I used Apache Spark on
 Databricks to put together two official US government datasets and compare the
 adult obesity with the population of each state. I picked this topic because I am
